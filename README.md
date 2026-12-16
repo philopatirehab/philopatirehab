@@ -1,34 +1,27 @@
-# Philopatir Ehab
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:161b22,100:1f6feb&height=170&section=header&text=Philopatir&fontSize=54&fontColor=ffffff&fontAlignY=45&desc=Software%20Engineering%20%E2%80%A2%20AI%20%26%20Mobile%20Applications&descAlignY=70&descSize=16" width="100%" />
 
-**Software Engineering Student · AI & Mobile App Development**
+  <br /><br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-username)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-1F2937?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@gmail.com)
-
----
-
-### What I Do
-
-I'm a second-year Software Engineering student interested in where **Artificial Intelligence** meets **Mobile Applications**. I enjoy building software that is both technically solid under the hood and practical in a user's hands—from learning core machine learning models to designing clean mobile interfaces and backend systems.
+  <a href="https://www.linkedin.com/in/philopatir-ehab-ab4b7b454/">
+    <img src="https://img.shields.io/badge/LinkedIn-Philopatir_Ehab-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</div>
 
 ---
 
-### Areas of Interest
+### About
 
-- **Mobile App Development:** Building responsive, user-focused mobile experiences and connecting apps to reliable APIs and databases.
-- **Artificial Intelligence & Machine Learning:** Studying ML foundations, neural networks, and how to integrate smart features into everyday mobile software.
-- **Software Engineering & Systems:** Writing structured, maintainable code and applying real project management and database design principles.
+I am a software engineering student and I like artificial intelligence along with mobile applications. It seems these things are starting to connect but I am still figuring out the details. Building fundamentals in programming and core computer science takes time and I am working on that right now.
 
 ---
 
-### Featured Work
+### What I'm Exploring
 
-- **MediConnect Egypt (Pilot System Planning):** Full project charter, scope, WBS, RACI matrix, and 24-week schedule for a unified digital health records platform.
-- **Library Management System:** Object-oriented Java Swing desktop application with item polymorphism, borrow/return tracking, and automated fee calculation.
-- **University Management Database:** Multi-table relational database system with dynamic queries, forms, and reporting workflows.
+Learning how apps connect to data and backends is part of the mobile side while machine learning basics and how models actually work come up on the artificial intelligence side. Python and C plus java and c plus plus are the languages I practice with for structured problem solving. That part is kind of broad though and I think the practical uses are what matter most.
 
 ---
 
-### Languages & Tools
+### Perspective
 
-![Languages & Tools](https://skillicons.dev/icons?i=python,java,cpp,mysql,git,github&theme=dark)
+Some people see it one way and others do not. I might be oversimplifying how intelligent features fit into apps but it feels like that connection is worth paying attention to.
