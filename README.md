@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:161b22,100:1f6feb&height=170&section=header&text=Philopatir&fontSize=54&fontColor=ffffff&fontAlignY=45&desc=Software%20Engineering%20%E2%80%A2%20AI%20%26%20Mobile%20Applications&descAlignY=70&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=2345676543&section=header&reversal=false&text=Philopatir&textBg=false&fontColor=FFFFFF&fontSize=30&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&descSize=20&descAlign=50&descAlignY=60" alt="Philopatir" width="100%" />
 
   <br /><br />
 
